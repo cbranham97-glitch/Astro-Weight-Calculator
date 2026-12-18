@@ -1,14 +1,46 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-  <meta charset="utf-8">
   <title>Astro Weight Calculator</title>
+  <!--Metadata-->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple weight calculator that calculates your weight on different planets.">
+  <meta name="keywords" content="weight, calculator, planets, astronomy">
+  <meta name="author" content="Christopher Branham">
+  <link rel="icon" type="image/png" href="./images/icon.png">
+  <link rel="stylesheet" href="./styles.css">
 </head>
 
 <body>
   <!-- Write your markup here  -->
+  <section id="header">
+   <header>
+     <h1>Astro Weight Calculator</h1>
+     <button id="theme-toggle" onclick="myFunction()">Dark Mode</button>
+   </header>
+  </section>
+  
+  <section>
 
+    <div class="flex">
+      <input id="user-weight" type="text" placeholder="Weight (lbs)"/>
+      <select id="planets">
+      </select>
+    </div>
+
+    <div class="flex">
+      <button id="calculate-button" onclick="handleClickEvent()">Calculate!</button>
+    </div>
+  </section>
+
+  <section class="flex" id="output-container">
+    <p id="output"></p>
+  </section>
+
+  <footer class="footer">
+  </footer>
   <script src="main.js" charset="utf-8"></script>
 </body>
 

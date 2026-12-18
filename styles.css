@@ -1,0 +1,112 @@
+.audiowide-regular {
+  font-family: "Audiowide", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+p {
+    font-family: audiowide;
+    text-align: center;
+    color: ivory;
+}
+
+#output {
+    font-size: xx-large;
+}
+
+body {
+    background-image: url('images/background-light.png');
+    background-size: cover;
+    font-family: audiowide;
+    transition: background-image 0.3s ease;
+}
+
+.dark-mode {
+    background-image: url('images/background-dark.png');
+}
+
+
+
+header {
+    font-family: audiowide;
+    text-align: center;
+    color:ivory;
+    text-decoration: rgb(42, 164, 24);
+    margin-bottom: 5rem;
+    margin-top:3rem;
+}
+
+button {
+    background-color:ivory;
+    border-radius:3em;
+    font-size: large;
+    padding:10px 20px;
+}
+
+
+
+select {
+    border-radius:3em;
+    background-color: ivory;
+    font-size: large;
+    padding:10px 20px;
+}
+input {
+    border-radius: 3em;
+    background-color: ivory;
+    font-size:large;
+    padding:10px 20px;
+
+}
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    font-family: audiowide;
+    color: ivory;
+    font-size: small;
+    margin-top: 15em;
+}
+
+label {
+    font-family: audiowide;
+    color: ivory;
+
+}
+
+#weight-label {
+    margin-bottom: 2em;
+    margin-right: 5em;
+}
+
+#planet-label {
+    margin-bottom: 2em;
+    margin-left:5em;
+}
+
+#user-weight {
+    margin-bottom: 2em;
+}
+
+#planets {
+    margin-bottom: 2em;
+    margin-left:5em;
+}
+
+.flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:auto;
+}
+
+
+#output-container p {
+    background-color: rgba(255, 255, 255, 0);
+    backdrop-filter: blur(30px);
+}
+
+ul {
+    list-style: none;
+}
